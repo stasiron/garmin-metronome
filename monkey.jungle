@@ -1,0 +1,13 @@
+project.manifest = manifest.xml
+
+# Screens without gray shades (2 or 8 colors) use a simplified palette
+base.excludeAnnotations = lowcolor
+descentg1.excludeAnnotations = hicolor
+fr55.excludeAnnotations = hicolor
+instinct2.excludeAnnotations = hicolor
+instinct2s.excludeAnnotations = hicolor
+instinct2x.excludeAnnotations = hicolor
+instinct3solar45mm.excludeAnnotations = hicolor
+instinctcrossover.excludeAnnotations = hicolor
+instincte40mm.excludeAnnotations = hicolor
+instincte45mm.excludeAnnotations = hicolor

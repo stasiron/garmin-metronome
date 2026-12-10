@@ -1,0 +1,16 @@
+# Build output (contains local paths)
+bin/
+*.prg
+*.iq
+*.debug.xml
+
+# Signing keys must never be committed
+*.der
+*.pem
+*.key
+
+# Editors / OS
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store

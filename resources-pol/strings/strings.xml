@@ -1,0 +1,35 @@
+<resources>
+    <strings>
+        <string id="AppName">Metronom</string>
+        <string id="Bpm">BPM</string>
+        <string id="Tempo">Tempo</string>
+        <string id="TapTempo">Wybij tempo</string>
+        <string id="TapHint">Stukaj w ekran lub START</string>
+        <string id="Meter">Metrum</string>
+        <string id="Accents">Akcenty</string>
+        <string id="EditAccents">Edytuj wzór</string>
+        <string id="PresetOne">Na 1</string>
+        <string id="PresetOneThree">Na 1 i 3</string>
+        <string id="PresetAll">Wszystkie</string>
+        <string id="PresetNone">Bez akcentów</string>
+        <string id="Visual">Wizualny</string>
+        <string id="Vibration">Wibracje</string>
+        <string id="Sound">Dźwięk</string>
+        <string id="AccentExtra">Akcent dodaje</string>
+        <string id="AccentExtraSub">Dodatkowy sygnał na akcent</string>
+        <string id="VibeAccentSub">Długa i mocna</string>
+        <string id="SoundAccentSub">Wyższy ton</string>
+        <string id="VibeStrength">Siła wibracji</string>
+        <string id="Weak">Słaba</string>
+        <string id="Medium">Średnia</string>
+        <string id="Strong">Mocna</string>
+        <string id="FlashStyle">Styl błysku</string>
+        <string id="Ring">Pierścień</string>
+        <string id="FullScreen">Cały ekran</string>
+        <string id="DisabledInSettings">Wył. w ustawieniach zegarka</string>
+        <string id="LevelAccent">Akcent</string>
+        <string id="LevelNormal">Zwykłe</string>
+        <string id="LevelMute">Cisza</string>
+        <string id="Step">Krok</string>
+    </strings>
+</resources>

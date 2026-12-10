@@ -1,0 +1,35 @@
+<resources>
+    <strings>
+        <string id="AppName">Metronome</string>
+        <string id="Bpm">BPM</string>
+        <string id="Tempo">Tempo</string>
+        <string id="TapTempo">Tap tempo</string>
+        <string id="TapHint">Tap screen or START</string>
+        <string id="Meter">Time signature</string>
+        <string id="Accents">Accents</string>
+        <string id="EditAccents">Edit pattern</string>
+        <string id="PresetOne">On beat 1</string>
+        <string id="PresetOneThree">On 1 and 3</string>
+        <string id="PresetAll">All beats</string>
+        <string id="PresetNone">No accents</string>
+        <string id="Visual">Visual</string>
+        <string id="Vibration">Vibration</string>
+        <string id="Sound">Sound</string>
+        <string id="AccentExtra">Accent adds</string>
+        <string id="AccentExtraSub">Extra signal on accents</string>
+        <string id="VibeAccentSub">Long and strong</string>
+        <string id="SoundAccentSub">Higher tone</string>
+        <string id="VibeStrength">Vibration strength</string>
+        <string id="Weak">Weak</string>
+        <string id="Medium">Medium</string>
+        <string id="Strong">Strong</string>
+        <string id="FlashStyle">Flash style</string>
+        <string id="Ring">Ring</string>
+        <string id="FullScreen">Full screen</string>
+        <string id="DisabledInSettings">Off in watch settings</string>
+        <string id="LevelAccent">Accent</string>
+        <string id="LevelNormal">Normal</string>
+        <string id="LevelMute">Mute</string>
+        <string id="Step">Step</string>
+    </strings>
+</resources>
