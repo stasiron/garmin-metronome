@@ -87,3 +87,7 @@ You can also use VS Code with the *Monkey C* extension: run **Build for Device**
 | `resources/` | English strings and icons |
 | `resources-pol/` | Polish strings |
 | `monkey.jungle` | build config, including the palette per device |
+
+## License
+
+[MIT](LICENSE)
